@@ -1,7 +1,7 @@
 FROM eclipse-temurin:25-jdk AS builder
 WORKDIR /workspace
 COPY . .
-RUN --mount=type=cache,target=/root/.gradle \
+RUN --mount=type=cache,target=/root/.gradle,sharing=locked \
     ./gradlew :modules:practise-11:telegram-service:bootJar --no-daemon
 
 FROM eclipse-temurin:25-jre

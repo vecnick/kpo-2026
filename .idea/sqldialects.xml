@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/001-create-users.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/002-create-api-keys.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/003-create-wallets.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/004-create-models.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/005-create-model-prices.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/006-create-ai-requests.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/007-create-usage-records.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/008-create-wallet-transactions.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/009-index-api-keys-user.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/010-index-model-prices-lookup.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/011-index-ai-requests-user-created.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/012-index-wallet-transactions-created.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/013-seed-model-and-price.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/015-create-telegram-link-codes.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/016-create-outbox-events.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/017-unique-outbox-business-key.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/018-index-outbox-ready.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/025-create-link-redemptions.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/026-allow-telegram-without-api-key.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/027-add-request-source.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/build/resources/main/db/gateway/changelog/changes/028-check-request-source.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/001-create-users.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/002-create-api-keys.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/003-create-wallets.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/004-create-models.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/005-create-model-prices.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/006-create-ai-requests.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/007-create-usage-records.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/008-create-wallet-transactions.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/009-index-api-keys-user.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/010-index-model-prices-lookup.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/011-index-ai-requests-user-created.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/012-index-wallet-transactions-created.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/013-seed-model-and-price.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/015-create-telegram-link-codes.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/016-create-outbox-events.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/017-unique-outbox-business-key.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/018-index-outbox-ready.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/025-create-link-redemptions.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/026-allow-telegram-without-api-key.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/027-add-request-source.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/gateway/src/main/resources/db/gateway/changelog/changes/028-check-request-source.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/001-create-telegram-bindings.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/002-create-inbox-events.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/003-create-telegram-updates.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/004-create-telegram-notifications.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/005-index-telegram-ready.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/006-create-telegram-poll-state.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/007-seed-telegram-poll-state.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/008-add-message-part-index.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/009-drop-single-update-reply.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/build/resources/main/db/telegram/changelog/changes/010-unique-update-message-part.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/001-create-telegram-bindings.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/002-create-inbox-events.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/003-create-telegram-updates.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/004-create-telegram-notifications.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/005-index-telegram-ready.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/006-create-telegram-poll-state.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/007-seed-telegram-poll-state.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/008-add-message-part-index.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/009-drop-single-update-reply.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/modules/practise-11-res/telegram-service/src/main/resources/db/telegram/changelog/changes/010-unique-update-message-part.sql" dialect="GenericSQL" />
+  </component>
+</project>
