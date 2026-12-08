@@ -13,3 +13,7 @@ include("modules:practise-10")
 include("modules:practise-10-res")
 include("modules:practise-10-res:gateway")
 include("modules:practise-10-res:telegram-service")
+
+include("modules:practise-11")
+include("modules:practise-11:gateway")
+include("modules:practise-11:telegram-service")
